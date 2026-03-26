@@ -1,0 +1,14 @@
+/Users/wen/Desktop/ejercicio3/ejercicioApp/bin/Debug/net10.0/ejercicioApp
+/Users/wen/Desktop/ejercicio3/ejercicioApp/bin/Debug/net10.0/ejercicioApp.deps.json
+/Users/wen/Desktop/ejercicio3/ejercicioApp/bin/Debug/net10.0/ejercicioApp.runtimeconfig.json
+/Users/wen/Desktop/ejercicio3/ejercicioApp/bin/Debug/net10.0/ejercicioApp.dll
+/Users/wen/Desktop/ejercicio3/ejercicioApp/bin/Debug/net10.0/ejercicioApp.pdb
+/Users/wen/Desktop/ejercicio3/ejercicioApp/obj/Debug/net10.0/ejercicioApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/wen/Desktop/ejercicio3/ejercicioApp/obj/Debug/net10.0/ejercicioApp.AssemblyInfoInputs.cache
+/Users/wen/Desktop/ejercicio3/ejercicioApp/obj/Debug/net10.0/ejercicioApp.AssemblyInfo.cs
+/Users/wen/Desktop/ejercicio3/ejercicioApp/obj/Debug/net10.0/ejercicioApp.csproj.CoreCompileInputs.cache
+/Users/wen/Desktop/ejercicio3/ejercicioApp/obj/Debug/net10.0/ejercicioApp.dll
+/Users/wen/Desktop/ejercicio3/ejercicioApp/obj/Debug/net10.0/refint/ejercicioApp.dll
+/Users/wen/Desktop/ejercicio3/ejercicioApp/obj/Debug/net10.0/ejercicioApp.pdb
+/Users/wen/Desktop/ejercicio3/ejercicioApp/obj/Debug/net10.0/ejercicioApp.genruntimeconfig.cache
+/Users/wen/Desktop/ejercicio3/ejercicioApp/obj/Debug/net10.0/ref/ejercicioApp.dll

@@ -1,0 +1,14 @@
+/Users/wen/Desktop/actividad2/actividadApp/bin/Debug/net10.0/actividadApp
+/Users/wen/Desktop/actividad2/actividadApp/bin/Debug/net10.0/actividadApp.deps.json
+/Users/wen/Desktop/actividad2/actividadApp/bin/Debug/net10.0/actividadApp.runtimeconfig.json
+/Users/wen/Desktop/actividad2/actividadApp/bin/Debug/net10.0/actividadApp.dll
+/Users/wen/Desktop/actividad2/actividadApp/bin/Debug/net10.0/actividadApp.pdb
+/Users/wen/Desktop/actividad2/actividadApp/obj/Debug/net10.0/actividadApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/wen/Desktop/actividad2/actividadApp/obj/Debug/net10.0/actividadApp.AssemblyInfoInputs.cache
+/Users/wen/Desktop/actividad2/actividadApp/obj/Debug/net10.0/actividadApp.AssemblyInfo.cs
+/Users/wen/Desktop/actividad2/actividadApp/obj/Debug/net10.0/actividadApp.csproj.CoreCompileInputs.cache
+/Users/wen/Desktop/actividad2/actividadApp/obj/Debug/net10.0/actividadApp.dll
+/Users/wen/Desktop/actividad2/actividadApp/obj/Debug/net10.0/refint/actividadApp.dll
+/Users/wen/Desktop/actividad2/actividadApp/obj/Debug/net10.0/actividadApp.pdb
+/Users/wen/Desktop/actividad2/actividadApp/obj/Debug/net10.0/actividadApp.genruntimeconfig.cache
+/Users/wen/Desktop/actividad2/actividadApp/obj/Debug/net10.0/ref/actividadApp.dll
